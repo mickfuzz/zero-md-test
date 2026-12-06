@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "label": "Home", "page": "home" },
+    { "label": "About", "page": "about" },
+    { "label": "Books", "page": "books" },
+    { "label": "News", "page": "news" },
+    { "label": "Contact", "page": "contact" }
+  ]
+}
