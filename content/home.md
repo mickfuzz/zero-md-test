@@ -21,3 +21,6 @@ Edit this page in Pages CMS. Try inserting a layout using the slash menu. OK! su
 ## Ordinary Markdown image
 
 ![Sample book](images/book.jpg)
+
+## Test uploaded image
+
