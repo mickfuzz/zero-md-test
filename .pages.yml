@@ -7,7 +7,7 @@ content:
     label: Home page
     type: file
     path: content/home.md
-    format: raw
+    format: yaml-frontmatter
     fields:
       - name: body
         label: Page content
