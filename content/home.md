@@ -1,7 +1,8 @@
-
+---
+---
 # Image placement experiments
 
-Edit this page in Pages CMS. Try inserting a layout using the slash menu. OK! sure!  
+Edit this page in Pages CMS. Try inserting a layout using the slash menu. OK! sure!  Yes
 
 ## Image on left
 
@@ -25,4 +26,4 @@ Edit this page in Pages CMS. Try inserting a layout using the slash menu. OK! su
 
 ## Test uploaded image
 
-<div class="image-full"><img src="images/computer_club.png"><p></p></div>
+<div class="image-full"><p></p><img src="images/computer_club.png"><p></p><p></p></div>
