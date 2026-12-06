@@ -5,25 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Image layout experiment</title>
 
-<script type="module">
-  import ZeroMd from 'https://cdn.jsdelivr.net/npm/zero-md@3';
-
-  customElements.define('zero-md', class extends ZeroMd {
-    async load() {
-      await super.load();
-
-      this.marked.use({
-        hooks: {
-          preprocess(markdown) {
-            return markdown.replace(
-              /^---[ \t]*\r?\n[\s\S]*?^---[ \t]*(?:\r?\n|$)/m,
-              ''
-            );
-          }
-        }
-      });
-    }
-  });
+<script type="module"
+  src="https://cdn.jsdelivr.net/npm/zero-md@3?register">
 </script>
 
   <style>
@@ -113,11 +96,32 @@
   <header>
     Static website experiment
   </header>
+<main id="content"></main>
 
-  <main>
-    <zero-md src="content/home.md" no-shadow>
-    </zero-md>
-  </main>
+<script>
+async function loadPage() {
+  const response = await fetch('content/home.md');
+  let markdown = await response.text();
+
+  // Remove YAML front matter
+  markdown = markdown.replace(
+    /^---[ \t]*\r?\n[\s\S]*?^---[ \t]*(?:\r?\n|$)/m,
+    ''
+  );
+
+  const viewer = document.createElement('zero-md');
+  viewer.setAttribute('no-shadow', '');
+
+  const source = document.createElement('script');
+  source.type = 'text/markdown';
+  source.textContent = markdown;
+
+  viewer.appendChild(source);
+  document.getElementById('content').appendChild(viewer);
+}
+
+loadPage();
+</script>
 
   <footer>
     Zero-md · Pages CMS · No build process
