@@ -1,4 +1,5 @@
 <!--
+title: Home Page
 -->
 # Image placement experiments
 
