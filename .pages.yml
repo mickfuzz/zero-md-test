@@ -1,0 +1,36 @@
+media:
+  input: images
+  output: images
+content:
+- name: home
+  label: Home page
+  type: file
+  path: content/home.md
+  fields:
+  - name: body
+    label: Page content
+    type: rich-text
+    options:
+      html:
+        keep:
+        - div.image-left
+        - div.image-right
+        - div.image-centre
+        - div.image-full
+      snippets:
+      - label: Image on left
+        format: html
+        source: <div class="image-left"><p><img src="images/book.jpg" alt="Sample
+          image"></p><p>Replace the image and edit this text.</p></div>
+      - label: Image on right
+        format: html
+        source: <div class="image-right"><p><img src="images/book.jpg" alt="Sample
+          image"></p><p>Replace the image and edit this text.</p></div>
+      - label: Centred image
+        format: html
+        source: <div class="image-centre"><p><img src="images/book.jpg" alt="Sample
+          image"></p><p>Replace the image and edit this text.</p></div>
+      - label: Full-width image
+        format: html
+        source: <div class="image-full"><p><img src="images/landscape.jpg" alt="Sample
+          image"></p><p>Replace the image and edit this text.</p></div>
