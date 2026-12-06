@@ -96,32 +96,10 @@
   <header>
     Static website experiment
   </header>
-<main id="content"></main>
-
-<script>
-async function loadPage() {
-  const response = await fetch('content/home.md');
-  let markdown = await response.text();
-
-  // Remove YAML front matter
-  markdown = markdown.replace(
-    /^---[ \t]*\r?\n[\s\S]*?^---[ \t]*(?:\r?\n|$)/m,
-    ''
-  );
-
-  const viewer = document.createElement('zero-md');
-  viewer.setAttribute('no-shadow', '');
-
-  const source = document.createElement('script');
-  source.type = 'text/markdown';
-  source.textContent = markdown;
-
-  viewer.appendChild(source);
-  document.getElementById('content').appendChild(viewer);
-}
-
-loadPage();
-</script>
+  
+<main>
+  <zero-md src="content/home.md" no-shadow></zero-md>
+</main>
 
   <footer>
     Zero-md · Pages CMS · No build process
