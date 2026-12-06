@@ -3,13 +3,20 @@ media:
   output: images
 
 content:
-  - name: home
-    label: Home page
-    type: file
-    path: content/home.md
+  - name: pages
+    label: Website pages
+    type: collection
+    path: content
     format: yaml-frontmatter
     delimiters: ["<!--", "-->"]
+    filename:
+      template: "{title}.md"
     fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+
       - name: body
         label: Page content
         type: rich-text
@@ -20,6 +27,7 @@ content:
               - div.image-right
               - div.image-centre
               - div.image-full
+
           snippets:
             - label: Image on left
               format: html
