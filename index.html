@@ -125,13 +125,7 @@
     <h1>My website</h1>
   </header>
 
-  <nav>
-    <a href="?page=home">Home</a>
-    <a href="?page=about">About</a>
-    <a href="?page=books">Books</a>
-    <a href="?page=news">News</a>
-    <a href="?page=contact">Contact</a>
-  </nav>
+  <nav id="navigation"></nav>
 
   <main id="content"></main>
 
@@ -140,6 +134,9 @@
   </footer>
 
   <script>
+
+    // Identify the requested page
+
     const params = new URLSearchParams(window.location.search);
     const requested = params.get('page') || 'home';
 
@@ -147,21 +144,55 @@
       ? requested
       : 'home';
 
+
+    // Load the Markdown content
+
     const viewer = document.createElement('zero-md');
+
     viewer.setAttribute('no-shadow', '');
     viewer.setAttribute('src', `content/${page}.md`);
 
     document.getElementById('content').appendChild(viewer);
 
-    document.querySelectorAll('nav a').forEach(link => {
-      if (link.getAttribute('href') === `?page=${page}`) {
-        link.classList.add('active');
-        link.setAttribute('aria-current', 'page');
-      }
-    });
 
-    document.title =
-      page.charAt(0).toUpperCase() + page.slice(1) + ' | My website';
+    // Load and generate the navigation menu
+
+    fetch('navigation.json', { cache: 'no-cache' })
+      .then(response => {
+        if (!response.ok) {
+          throw new Error('Could not load navigation.json');
+        }
+        return response.json();
+      })
+      .then(data => {
+
+        const nav = document.getElementById('navigation');
+
+        data.items.forEach(item => {
+
+          const link = document.createElement('a');
+
+          link.textContent = item.label;
+          link.href = `?page=${encodeURIComponent(item.page)}`;
+
+          if (item.page === page) {
+            link.classList.add('active');
+            link.setAttribute('aria-current', 'page');
+          }
+
+          nav.appendChild(link);
+
+          if (item.page === page) {
+            document.title = item.label + ' | My website';
+          }
+
+        });
+
+      })
+      .catch(error => {
+        console.error('Navigation error:', error);
+      });
+
   </script>
 
 </body>
