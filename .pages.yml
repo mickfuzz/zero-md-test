@@ -8,6 +8,7 @@ content:
     type: file
     path: content/home.md
     format: yaml-frontmatter
+    delimiters: ["<!--", "-->"]
     fields:
       - name: body
         label: Page content
