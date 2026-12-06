@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Image layout experiment</title>
+  <title>My website</title>
 
-<script type="module"
-  src="https://cdn.jsdelivr.net/npm/zero-md@3?register">
-</script>
+  <script type="module"
+    src="https://cdn.jsdelivr.net/npm/zero-md@3?register">
+  </script>
 
   <style>
     body {
@@ -23,8 +23,36 @@
       color: white;
     }
 
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    nav {
+      background: #374b53;
+      padding: 0.8rem 5%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    nav a.active {
+      font-weight: bold;
+      border-bottom: 2px solid white;
+    }
+
     main {
       max-width: 850px;
+      min-height: 60vh;
       margin: 2rem auto;
       padding: 0 1rem;
     }
@@ -94,16 +122,47 @@
 <body>
 
   <header>
-    Static website experiment
+    <h1>My website</h1>
   </header>
-  
-<main>
-  <zero-md src="content/home.md" no-shadow></zero-md>
-</main>
+
+  <nav>
+    <a href="?page=home">Home</a>
+    <a href="?page=about">About</a>
+    <a href="?page=books">Books</a>
+    <a href="?page=news">News</a>
+    <a href="?page=contact">Contact</a>
+  </nav>
+
+  <main id="content"></main>
 
   <footer>
-    Zero-md · Pages CMS · No build process
+    Powered by Zero-md and Pages CMS
   </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const requested = params.get('page') || 'home';
+
+    const page = /^[a-zA-Z0-9_-]+$/.test(requested)
+      ? requested
+      : 'home';
+
+    const viewer = document.createElement('zero-md');
+    viewer.setAttribute('no-shadow', '');
+    viewer.setAttribute('src', `content/${page}.md`);
+
+    document.getElementById('content').appendChild(viewer);
+
+    document.querySelectorAll('nav a').forEach(link => {
+      if (link.getAttribute('href') === `?page=${page}`) {
+        link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
+      }
+    });
+
+    document.title =
+      page.charAt(0).toUpperCase() + page.slice(1) + ' | My website';
+  </script>
 
 </body>
 </html>
