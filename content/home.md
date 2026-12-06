@@ -1,5 +1,3 @@
----
----
 # Image placement experiments
 
 Edit this page in Pages CMS. Try inserting a layout using the slash menu. OK! sure!  v
