@@ -1,7 +1,7 @@
 <!--
 title: " Judy Kendall Writer"
 -->
-/**Judy Kendall**
+## **Judy Kendall**
 
 **poet, haiku writer, visual text creator, thinker, creative workshop facilitator**
 
@@ -15,13 +15,11 @@ title: " Judy Kendall Writer"
 
 ![](images/IMG_7606.JPG)
 
-/**Judy Kendall**
+## About
 
 **award-winning published poet, visual text creator and researcher into creative processes, with a strong interest in the human relation to the natural world.**
 
 ![](images/20250302_128_RightWhaleBay_GeraldinePrince.jpg)
-
-##        About                                                                                                  
 
                                                                                                                             **taken apart, the cabbage**
 
@@ -48,3 +46,7 @@ title: " Judy Kendall Writer"
 /***Radical Writing*, a collaborative exploration with Professor Ursula Hurley into performative experimental modes of creative/critical writing practice that do not need to be meta-spoken.**
 
 ## Publications
+
+![](images/Inarticulacy%20Cover%20Image.1.jpeg)
+
+/
