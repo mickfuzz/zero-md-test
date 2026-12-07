@@ -21,11 +21,11 @@ title: " Judy Kendall Writer"
 
 ![](images/20250302_128_RightWhaleBay_GeraldinePrince.jpg)
 
-                                                                                                                            **taken apart, the cabbage**
+                                                                                                            **taken apart, the cabbage**
 
-                                                                                                                                           **becomes all heart**
+                                                                                                                                 **becomes all heart**
 
-                                                                                                                                           **and leaves**
+                                                                                                                                               **and leaves**
 
 ![](images/Cabbage%20poetry%20reading%20Stirred%20copy.jpg)
 
@@ -49,4 +49,4 @@ title: " Judy Kendall Writer"
 
 ![](images/Inarticulacy%20Cover%20Image.1.jpeg)
 
-/
+**Shortlisted for the international 2026 Max Nänny Word and Image Prize. An investigation into the powerful effects occurring at the threshold between articulation and inarticulation in original and translated works, this book models how creative writing research, practice, processes, products and theories can further academic thought. Published by Bloomsbury. Click on cover for link.**
