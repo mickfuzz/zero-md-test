@@ -7,25 +7,29 @@ title: " Judy Kendall Writer"
 
 ![](images/JudySept2019.jpg)
 
-                                                           **travelling light**
+```
+                                                       **travelling light**
 
-                                                           **I will my neighbour**
+                                                       **I will my neighbour**
 
-                                                           **to turn the page**
+                                                       **to turn the page**
+```
 
 ![](images/IMG_7606.JPG)
 
 ## About
 
-**award-winning published poet, visual text creator and researcher into creative processes, with a strong interest in the human relation to the natural world.**
+**Award-winning published poet, visual text creator and researcher into creative processes, with a strong interest in the human relation to the natural world.**
 
 ![](images/20250302_128_RightWhaleBay_GeraldinePrince.jpg)
 
-                                                                                                            **taken apart, the cabbage**
+```
+                                                                                                        **taken apart, the cabbage**
 
-                                                                                                                                 **becomes all heart**
+                                                                                                                             **becomes all heart**
 
-                                                                                                                                               **and leaves**
+                                                                                                                                           **and leaves**
+```
 
 ![](images/Cabbage%20poetry%20reading%20Stirred%20copy.jpg)
 
@@ -43,10 +47,10 @@ title: " Judy Kendall Writer"
 
 ![](images/IMG_5056.jpg)
 
-/***Radical Writing*, a collaborative exploration with Professor Ursula Hurley into performative experimental modes of creative/critical writing practice that do not need to be meta-spoken.**
+***Radical Writing*, a collaborative exploration with Professor Ursula Hurley into performative experimental modes of creative/critical writing practice that do not need to be meta-spoken.**
 
 ## Publications
 
 ![](images/Inarticulacy%20Cover%20Image.1.jpeg)
 
-**Shortlisted for the international 2026 Max Nänny Word and Image Prize. An investigation into the powerful effects occurring at the threshold between articulation and inarticulation in original and translated works, this book models how creative writing research, practice, processes, products and theories can further academic thought. Published by Bloomsbury. Click on cover for link.**
+**Shortlisted for the international 2026 Max Nänny Word and Image Prize. An investigation into the powerful effects occurring at the threshold between articulation and inarticulation in original and translated works, this book models how creative writing research, practice, processes, products and theories can further academic thought. Published by Bloomsbury, [click for link.](https://www.bloomsbury.com/uk/inarticulacy-in-creative-writing-practice-and-translation-9781350502390/)**
