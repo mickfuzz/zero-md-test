@@ -1,8 +1,9 @@
 <!--
 title: Workshops
 -->
-
 ## Previous workshops and discussions
+
+![image](images/icons/appleI.png)
 
 Our sessions combine practical workshops, informal discussions and opportunities to experiment with technology. Topics we have explored include:
 
