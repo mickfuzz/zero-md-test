@@ -9,7 +9,8 @@ The Todmorden Retro Computer Club is a community programme that helps people exp
 
 ## A publicity flyer
 
-<div class="image-full"><p></p><img src="images/computer_club.png"><p></p><p></p></div>
+<img src="images/computer_club.png" width="450" alt="Computer club flyer">
+
 
 # Todmorden Retro Computer Club
 
