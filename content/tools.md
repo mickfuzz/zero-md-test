@@ -1,8 +1,9 @@
 <!--
 title: Tools
 -->
-
 # Recommended Tools and Learning Resources
+
+<div class="image-left"><p></p><img src="images/630.png" alt="Sample image"><p>Some useful and sometimes unusual digital tools.</p></div>
 
 A collection of useful, mostly free and open-source tools for independent computing, creative projects and web publishing.
 
