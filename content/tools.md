@@ -1,4 +1,8 @@
 
+<!--
+title: Tools
+-->
+
 # Recommended Tools and Learning Resources
 
 A collection of useful, mostly free and open-source tools for independent computing, creative projects and web publishing.
