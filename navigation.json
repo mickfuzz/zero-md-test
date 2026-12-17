@@ -2,8 +2,8 @@
   "items": [
     { "label": "Home", "page": "home" },
     { "label": "About", "page": "about" },
-    { "label": "Books", "page": "books" },
-    { "label": "News", "page": "news" },
-    { "label": "Links", "page": "contact" }
+    { "label": "Workshops", "page": "workshops" },
+    { "label": "Tools", "page": "tools" },
+    { "label": "Links", "page": "links" }
   ]
 }
