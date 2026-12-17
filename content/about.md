@@ -3,6 +3,8 @@ title: About
 -->
 # Todmorden Retro Computer Club
 
+![old computer](images/icons/20than.png)
+
 Alongside practical skills, the club supports mental health self-care through calmer, more intentional digital habits and an ethical approach to technology.
 
 ## Who it is for
