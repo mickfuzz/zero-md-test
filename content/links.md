@@ -3,9 +3,11 @@ title: Link Page
 -->
 ## Contact Info and Links
 
+<div class="image-right"><p></p><img src="images/630.png" alt="Sample image"><p>Replace the image and edit this text.</p></div>
+
 - Email: [todmordenmakery@gmail.com](mailto:todmordenmakery@gmail.com)
 - Groups.io – Mailing list and group discussions
-- Signal – Group messaging channel
+- Signal – Group messaging channel - tbc
 - [YouTube](https://www.youtube.com/@todmordenmakery1515) – Videos and project updates
 - [GitHub](https://github.com/jamm-labs) – Code, resources and website templates
 
