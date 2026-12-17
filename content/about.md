@@ -1,7 +1,6 @@
 <!--
 title: About
 -->
-
 # Todmorden Retro Computer Club
 
 Alongside practical skills, the club supports mental health self-care through calmer, more intentional digital habits and an ethical approach to technology.
@@ -36,6 +35,4 @@ For those of you old enough to remember, there was a sense of wonder about the c
 
 In terms of how learning happens, the club takes an informal and social approach that suits both the goal of building community and the needs of some learners related to neurodiversity.
 
-Specifically, this involves choice-based tasks, calm pacing, and multiple ways of participating over the course of a session. We are still trialling how best to do this. As of December 2025, sessions start with introductions, followed by a presentation or demonstration on a topic, Q&amp;A, and then a more open, hack-lab-style second part. In this second part, we welcome different communication and working styles, pair or solo work, or quiet making and computing time.  
-
-<div class="image-right"><p></p><img src="images/book.jpg" alt="Sample image"><p>Replace the image and edit this text.</p></div>
+Specifically, this involves choice-based tasks, calm pacing, and multiple ways of participating over the course of a session. We are still trialling how best to do this. As of December 2026, sessions start with introductions, followed by a presentation or demonstration on a topic, Q&amp;A, and then a more open, hack-lab-style second part. In this second part, we welcome different communication and working styles, pair or solo work, or quiet making and computing time.
